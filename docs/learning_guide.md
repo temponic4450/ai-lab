@@ -118,14 +118,31 @@ nbstripout --install   # 레포 안에서 기기마다 한 번씩
 - ML부터 DL까지 실습 중심. 2025년 10월에 **PyTorch판**(*Hands-On Machine Learning with Scikit-Learn and PyTorch*)이 새로 나옴
 - 저자가 GitHub에 노트북 코드를 공개하고 있고, Colab에서 바로 열어 볼 수 있음
 
+**판별 노트북 코드 (저자 공식 GitHub)**
+
+| 판 | 프레임워크 | 상태 | 노트북 링크 |
+|---|---|---|---|
+| PyTorch판 1판 (2025.10) | scikit-learn + PyTorch | **최신**, dl_lab 코드 비교용 | [ageron/handson-mlp](https://github.com/ageron/handson-mlp) |
+| 3판 | scikit-learn + Keras/TensorFlow | 유지 중, 최신 라이브러리 기준 코드 | [ageron/handson-ml3](https://github.com/ageron/handson-ml3) |
+| 2판 | scikit-learn + Keras/TensorFlow 2 | 지원 종료(deprecated) | [ageron/handson-ml2](https://github.com/ageron/handson-ml2) |
+| 1판 | scikit-learn + TensorFlow 1 | 구버전(outdated) | [ageron/handson-ml](https://github.com/ageron/handson-ml) |
+
+**기타 링크**
+
 | 자료 | 링크 |
 |---|---|
-| PyTorch판 노트북 코드 (권장) | [ageron/handson-mlp](https://github.com/ageron/handson-mlp) |
-| TensorFlow/Keras판(3판) 노트북 코드 | [ageron/handson-ml3](https://github.com/ageron/handson-ml3) |
 | 저자 공식 사이트 | [ageron.github.io](https://ageron.github.io) |
-| O'Reilly 도서 페이지 | [바로가기](https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/) |
+| O'Reilly 도서 페이지 (PyTorch판) | [바로가기](https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/) |
 
-> 이 레포는 scikit-learn + PyTorch 구성이므로 **PyTorch판(handson-mlp)**이 구조와 더 잘 맞는다.
+**집에 있는 책(2025년 이전 구입, TensorFlow/Keras판) 활용법**
+
+| 책의 부분 | 활용 방법 | 참고할 노트북 |
+|---|---|---|
+| 1부: 머신러닝 (분류, 회귀, 트리, 앙상블, 차원 축소, 비지도 학습) | 책 그대로 따라가기 → ml_lab | 코드가 최신 scikit-learn에서 오류·경고가 나면 [handson-ml3](https://github.com/ageron/handson-ml3)의 같은 장 참고 |
+| 2부: 딥러닝 (신경망, CNN, RNN, Transformer) | 개념은 책으로, 코드는 PyTorch로 직접 작성 → dl_lab | [handson-mlp](https://github.com/ageron/handson-mlp)의 같은 주제 노트북과 비교 |
+
+> - 2판 노트북은 지원이 종료되었으므로, 책이 2판이어도 코드는 **3판(handson-ml3)** 기준으로 보는 것이 안전하다.
+> - 현재 `01_classification_baseline`은 책의 **3장(분류)**과 연결된다. 정밀도/재현율, 혼동 행렬, ROC 곡선을 이어서 실습하면 된다.
 
 ### 2-3. 논문
 
