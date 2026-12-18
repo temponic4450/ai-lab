@@ -1,5 +1,5 @@
 # %%
-from preamble import *
+from preamble import preamble_core, preamble_nemo
 from sklearn.model_selection import train_test_split
 from sklearn.datasets import make_moons
 from sklearn.datasets import load_breast_cancer
